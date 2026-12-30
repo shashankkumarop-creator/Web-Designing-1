@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 7 - Navigation Menu</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      margin: 20px;
+    }
+
+    .container {
+      border: 2px solid #333;
+      padding: 10px 10px 25px 10px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Block element for full-width header */
+    .header {
+      display: block;
+      background-color: #d3d3d3;
+      text-align: center;
+      padding: 12px;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    /* Inline element within the header text */
+    .header span {
+      display: inline;
+      color: red;
+    }
+
+    /* Inline-block navigation bar */
+    .inline-block-nav {
+      margin-bottom: 10px;
+    }
+
+    .inline-block-nav a {
+      display: inline-block;
+      background-color: #add8e6;
+      color: #004080;
+      text-decoration: none;
+      padding: 6px 12px;
+      margin-right: 5px;
+    }
+
+    /* Floated navigation bar */
+    .float-nav a {
+      float: left;
+      background-color: #90ee90;
+      color: #006400;
+      text-decoration: none;
+      padding: 6px 12px;
+      margin-right: 6px;
+    }
+
+    /* Clear property to prevent content overlap after floated elements */
+    .clear {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      My <span>Website</span> Navigation
+    </div>
+
+    <nav class="inline-block-nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <nav class="float-nav">
+      <a href="#">Dashboard</a>
+      <a href="#">Profile</a>
+      <a href="#">Messages</a>
+      <a href="#">Logout</a>
+    </nav>
+
+    <div class="clear"></div>
+  </div>
+
+</body>
+</html>
